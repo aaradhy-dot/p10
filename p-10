@@ -18,7 +18,7 @@
     <div class="right">
         <h2>Embedded Page</h2>
         <iframe name="frame" src="https://www.flipkart.com"></iframe>
-        <h2>Jammu Location Map</h2>
+        <h2>Nagpur Location Map</h2>
         <iframe src="https://www.google.com/maps?q=Nagpur&output=embed"></iframe>
     </div>
 </div>
