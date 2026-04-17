@@ -1,0 +1,111 @@
+<html>
+<head>
+    <title>PRACTICAL 10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Iframe & Map Embedding Demo</h1>
+</header>
+<div class="container">
+    <div class="left">
+        <h2>Navigation</h2>
+        <ul>
+            <li><a href="https://www.flipkart.com" target="frame">Flipkart</a></li>
+            <li><a href="https://www.wikipedia.org" target="frame">Wikipedia</a></li>
+        </ul>
+    </div>
+    <div class="right">
+        <h2>Embedded Page</h2>
+        <iframe name="frame" src="https://www.flipkart.com"></iframe>
+        <h2>Jammu Location Map</h2>
+        <iframe src="https://www.google.com/maps?q=Nagpur&output=embed"></iframe>
+    </div>
+</div>
+<footer>
+    <p>© 2026 Web Tech Practical</p>
+</footer>
+    <h4 align="right">
+Aaradhy Nimbalkar <br>
+CS25002
+</h4>
+</body>
+</html>
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #a42828;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.container {
+    display: flex;
+}
+
+.left {
+    width: 25%;
+    background: #ddd;
+    padding: 20px;
+}
+
+.left ul {
+    list-style: none;
+    padding: 0;
+}
+
+.left ul li {
+    margin: 10px 0;
+}
+
+.left a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.left a:hover {
+    color: blue;
+    text-decoration: underline;
+}
+
+.right {
+    width: 75%;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 2px solid #333;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+footer {
+    background: #9d1c1c;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+}
